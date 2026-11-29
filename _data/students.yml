@@ -1,5 +1,6 @@
 # Lab members shown on /students/
-# Optional fields per person: role, research_focus, image, website, website_label, email, bio
+# Optional fields per person: role, research_focus, image, website, website_label, email, bio,
+# author_names (other spellings used in publication author lists, e.g. [Edward Harake])
 # `group_start` on the first person of a group renders a section heading above them.
 
 main:
@@ -73,6 +74,7 @@ main:
     website: https://mingnan-y.github.io/
 
   - name: Samir Harake
+    author_names: [Edward Harake]
     group_start: Residents
     role: Neurosurgery Resident
     image: /assets/img/people/eharakej.webp

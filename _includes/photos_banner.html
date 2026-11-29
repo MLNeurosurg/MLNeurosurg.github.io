@@ -1,0 +1,56 @@
+{%- comment -%}
+  Clickable photo strip linking to /students/photos/.
+  Photos come from _data/lab_photos.yml entries marked `teaser: true`.
+{%- endcomment -%}
+{%- assign _teasers = site.data.lab_photos.main | where: "teaser", true -%}
+<style>
+  .photos-banner {
+    display: block;
+    position: relative;
+    margin: 8px 0 28px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-decoration: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+  }
+  .photos-banner-strip { display: flex; height: 150px; }
+  .photos-banner-strip img {
+    flex: 1 1 0;
+    min-width: 0;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+  }
+  .photos-banner:hover .photos-banner-strip img,
+  .photos-banner:focus-visible .photos-banner-strip img { transform: scale(1.05); }
+  .photos-banner-label {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 36px 18px 12px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0));
+    color: #fff;
+  }
+  .photos-banner-title { font-size: 1.35em; font-weight: 600; line-height: 1.2; }
+  .photos-banner-title .arrow { display: inline-block; transition: transform 0.25s ease; }
+  .photos-banner:hover .photos-banner-title .arrow { transform: translateX(4px); }
+  .photos-banner-sub { font-size: 0.88em; opacity: 0.9; margin-top: 2px; }
+  @media (max-width: 600px) {
+    .photos-banner-strip { height: 120px; }
+    .photos-banner-strip img:nth-child(n+4) { display: none; }
+  }
+</style>
+<div class="photos-banner-wrap">
+<a class="photos-banner" href="{{ '/students/photos/' | relative_url }}">
+  <div class="photos-banner-strip">
+    {%- for photo in _teasers limit: 5 %}
+    <img src="{{ photo.image | relative_url }}" alt="">
+    {%- endfor %}
+  </div>
+  <div class="photos-banner-label">
+    <div class="photos-banner-title">Fun lab photos <span class="arrow" aria-hidden="true">&rarr;</span></div>
+    <div class="photos-banner-sub">Outings, meals, talks, and celebrations with the team</div>
+  </div>
+</a>
+</div>

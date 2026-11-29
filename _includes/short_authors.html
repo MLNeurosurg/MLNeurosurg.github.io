@@ -1,0 +1,66 @@
+{%- comment -%}
+  Shortened author list for the homepage.
+  Usage: {% include short_authors.html authors=link.authors %}
+  Keeps, in original order:
+  - Co-first authors: consecutive leading names marked with <sup>*</sup>.
+  - Co-last authors:  consecutive trailing names marked with <sup>†</sup>.
+  - Every MLiNS lab member or alum (_data/students.yml, _data/alumni.yml,
+    including their author_names). Names match on first + last name, so
+    middle names/initials, degrees, and markers are ignored.
+  Each run of omitted authors becomes "…".
+{%- endcomment -%}
+
+{%- comment -%} Build "|first last|first last|" keys for the lab, once per page. {%- endcomment -%}
+{%- unless _lab_keys -%}
+  {%- assign _lab_keys = "|" -%}
+  {%- assign _people = site.data.students.main | concat: site.data.alumni.main -%}
+  {%- for p in _people -%}
+    {%- assign _variants = p.name | split: "|" -%}
+    {%- if p.author_names -%}{%- assign _variants = p.author_names | push: p.name -%}{%- endif -%}
+    {%- for v in _variants -%}
+      {%- assign _parts = v | split: "," | first | replace: "ß", "ss" | strip | downcase | split: " " -%}
+      {%- assign _lab_keys = _lab_keys | append: _parts.first | append: " " | append: _parts.last | append: "|" -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endunless -%}
+
+{%- assign _names = include.authors | replace: ", and ", ", " | split: ", " -%}
+
+{%- assign _lead = 1 -%}
+{%- if _names.first contains "*" -%}
+  {%- for n in _names offset:1 -%}
+    {%- unless n contains "*" -%}{%- break -%}{%- endunless -%}
+    {%- assign _lead = _lead | plus: 1 -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- assign _tail = 1 -%}
+{%- if _names.last contains "†" -%}
+  {%- assign _rev = _names | reverse -%}
+  {%- for n in _rev offset:1 -%}
+    {%- unless n contains "†" -%}{%- break -%}{%- endunless -%}
+    {%- assign _tail = _tail | plus: 1 -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- assign _tail_start = _names.size | minus: _tail -%}
+
+{%- assign _out = "" -%}
+{%- assign _gap = false -%}
+{%- for n in _names -%}
+  {%- assign _keep = false -%}
+  {%- if forloop.index0 < _lead or forloop.index0 >= _tail_start -%}
+    {%- assign _keep = true -%}
+  {%- else -%}
+    {%- assign _parts = n | strip_html | remove: "*" | remove: "†" | replace: "ß", "ss" | strip | downcase | split: " " -%}
+    {%- assign _key = "|" | append: _parts.first | append: " " | append: _parts.last | append: "|" -%}
+    {%- if _lab_keys contains _key -%}{%- assign _keep = true -%}{%- endif -%}
+  {%- endif -%}
+  {%- if _keep -%}
+    {%- if _out != "" -%}{%- assign _out = _out | append: ", " -%}{%- endif -%}
+    {%- if _gap -%}{%- assign _out = _out | append: "&hellip;, " -%}{%- assign _gap = false -%}{%- endif -%}
+    {%- assign _out = _out | append: n -%}
+  {%- else -%}
+    {%- assign _gap = true -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{%- if _names.size > 2 -%}{{ _out }}{%- else -%}{{ include.authors }}{%- endif -%}

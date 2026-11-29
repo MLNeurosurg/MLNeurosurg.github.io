@@ -1,0 +1,35 @@
+# Lab alumni shown on /students/ (rendered in students.md).
+# Fields: name, summary (shown after the name), author_names (optional: other
+# spellings used in publication author lists, so the homepage keeps them).
+# Everyone here and in students.yml is kept in the shortened homepage author lists.
+
+main:
+  - name: Soumyanil Banerjee, PhD
+    summary: Postdoctoral Fellow (2026) >> Research Scientist at Corewell Health
+  - name: Jacob Ogle
+    summary: Machine Learning Engineer (2026) >> Data Scientist at Ford Motor Company
+  - name: Renly Hou
+    summary: PhD (2026) >> Amazon
+    author_names: [Xinhai Hou]
+  - name: Asadur Chowdury
+    summary: Machine Learning Engineer (2025) >> Capital One
+  - name: Anna-Katharina Meissner
+    summary: Neurosurgeon-scientist >> Cologne Neurosurgery
+  - name: Shixuan Liu
+    summary: Undergraduate Researcher (2024) >> PhD at UIUC
+  - name: Eric Landgraf
+    summary: Graduate Student (2024) >> Ford
+  - name: Alexander Gedeon
+    summary: Graduate Student (2024) >> Amazon
+  - name: Daniel Li
+    summary: Visiting Researcher (2024) >> PhD at Dartmouth
+  - name: Sung Jik Cha
+    summary: Medical Student (2024) >> Johns Hopkins Neurology Resident
+  - name: Rachel Gologorsky
+    summary: Medical Student (2024) >> Mount Sinai Neurology Resident
+  - name: Abhishek Bhattacharya
+    summary: Medical Student (2023) >> Internal Medicine Resident at NYU
+  - name: Lisa Walsh
+    summary: Medical Student at UM (2023)
+  - name: Esteban Urias, MD
+    summary: Medical Student (2021) >> UM Internal Medicine Resident

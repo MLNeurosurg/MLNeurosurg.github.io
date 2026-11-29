@@ -25,7 +25,7 @@
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
       {% assign _title_href = link.url | default: link.pdf %}
       <div class="title"><a href="{{ _title_href | relative_url }}" target="_blank" rel="noopener">{{ link.title }}</a></div>
-      <div class="author">{{ link.authors }}</div>
+      <div class="author" title="{{ link.authors | strip_html | escape }}">{% include short_authors.html authors=link.authors %}</div>
       <div class="periodical"><em>{{ link.conference }}</em>
       </div>
       {% if link.description %}

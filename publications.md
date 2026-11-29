@@ -10,6 +10,8 @@ description: >-
 ## Publications {#publications}
 
 <!-- Complete list of lab publications. [Back to home](/). -->
-The complete list of MLiNS Lab publications.
+The complete and searchable list of MLiNS Lab publications below. 
+
+See also our publications on <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Hollon%2C%20Todd&sort=pubdate"><img src="/assets/img/social/US-NLM-PubMed-Logo.svg.png" alt="PubMed" style="height:1.4em;width:auto;vertical-align:middle;margin:0;display:inline"></a> and preprints on <a href="https://arxiv.org/search/?query=Hollon%2C+Todd&searchtype=all&source=header"><img src="/assets/img/venues/arxiv-logo.png" alt="arXiv" style="height:1.4em;width:auto;vertical-align:middle;margin:0;display:inline"></a>.
 
 {% include_relative _includes/publications.md %}
