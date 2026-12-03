@@ -4,6 +4,30 @@
 # Order here is the order on the page.
 
 main:
+  - image: /assets/img/lab/mlins_aaai_2025_rscd_yiwei.jpg
+    alt: "Yiwei Lyu standing beside his poster \"Step-calibrated diffusion for biomedical optical image restoration\" (RSCD) at AAAI 2025"
+    caption: "Yiwei presenting RSCD at AAAI 2025."
+  - image: /assets/img/lab/mlins_cvpr_2026_itemizedclip_yiwei.jpg
+    alt: "A crowd gathered at Yiwei Lyu's ItemizedCLIP poster, \"Learning complete and explainable visual representations from itemized text supervision\", at CVPR 2026 in Denver"
+    caption: "A steady stream of people at Yiwei's ItemizedCLIP poster at CVPR 2026."
+  - image: /assets/img/lab/mlins_neurips_2024_spt_renly.jpg
+    alt: "Renly Hou standing beside his poster \"A self-supervised framework for learning whole slide representations\" at the NeurIPS 2024 AIM-FM Workshop"
+    caption: "Renly presenting Slide Pre-trained Transformers (SPT) at NeurIPS 2024."
+  - image: /assets/img/lab/mlins_lab_with_antonia_novello.jpg
+    alt: "The MLiNS Lab team with Dr. Antonia Novello, former U.S. Surgeon General, who is holding a medal"
+    caption: "The whole lab with Dr. Antonia Novello, former U.S. Surgeon General."
+  - image: /assets/img/lab/mlins_lab_dinner_pacific_rim.jpg
+    alt: "MLiNS lab members smiling around a table at dinner at Pacific Rim"
+    caption: "Lab dinner at Pacific Rim."
+  - image: /assets/img/lab/mlins_phd_defense_renly.jpg
+    alt: "MLiNS lab members gathered in a classroom after Renly Hou's PhD thesis defense"
+    caption: "Celebrating Renly's successful PhD thesis defense. Congratulations, Dr. Hou!"
+  - image: /assets/img/lab/mlins_rsna_2026_neurovl_akshay.jpg
+    alt: "Akshay Rao at the podium presenting Neuro-VL: A frontier machine intelligence for human neuroimaging at RSNA 2026, with the Neuro-VL demo on screen"
+    caption: "Akshay presenting Neuro-VL at RSNA 2026."
+  - image: /assets/img/lab/mlins_rsna_2026_plenary_prima_neurovfm.jpg
+    alt: "RSNA 2026 plenary slide titled \"Several neuroimaging models have been released\", featuring BrainIAC, Prima, and NeuroVFM"
+    caption: "The RSNA 2026 plenary speaker highlighting Prima and NeuroVFM. We did not pay him, we promise!"
   - image: /assets/img/lab/mlins_mstp_retreat_akshay.jpg
     teaser: true
     alt: "Akshay Rao presenting \"Engineering a clinically-grounded vision-language AI system for neuroradiology interpretation\" at the MSTP retreat"

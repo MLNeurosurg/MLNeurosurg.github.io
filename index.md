@@ -10,10 +10,6 @@ We are actively *hiring phd students and postdocs in medical AI*. Projects can c
 
 **Patients seeking care:** please see [For Patients](/patients/) for how to request an appointment.
 
-## [Photos and Bios of MLiNS Team](/students/) {#team}
-
-The team, the team, the team.
-
 ## [MLiNS Research Programs](/research/) {#research}
 
 - <a class="program-list-link" href="/research/neuroimaging/" aria-hidden="true" tabindex="-1"><img class="program-list-icon" src="/assets/img/research/icons/neuroimaging.svg" alt="" width="48" height="48"></a> <span markdown="span">**[AI-based Neuroimaging](/research/neuroimaging/)** - AI for brain and spine imaging</span>
@@ -23,12 +19,11 @@ The team, the team, the team.
 - <a class="program-list-link" href="/research/collaborative-neuro-oncology/" aria-hidden="true" tabindex="-1"><img class="program-list-icon" src="/assets/img/research/icons/collaborative-neuro-oncology.svg" alt="" width="48" height="48"></a> <span markdown="span">**[Collaborative Neuro-Oncology](/research/collaborative-neuro-oncology/)** - team science in brain tumor research</span>
 {: .program-list}
 
-## [MLiNS Demos](https://apps.mlins.org/){:target="_blank" rel="noopener"} {#demos}
+## [Photos and Bios of MLiNS Team](/students/) {#team}
 
-<div class="demos-intro">
-<a href="https://apps.mlins.org/" target="_blank" rel="noopener"><img src="/assets/img/lab_logo/mlins_mark_umblue.png" alt="MLiNS Demos" width="64" height="64"></a>
-<p>Try our models in your browser - interactive demos for <strong>Prima</strong>, <strong>FastGlioma</strong>, and <strong>DeepGlioma</strong>.</p>
-</div>
+The team, the team, the team.
+
+{% include photos_banner.html %}
 
 ## MLiNS News {#news}
 
@@ -47,6 +42,14 @@ The team, the team, the team.
 - More news [HERE](/news/).
 
 <p class="back-to-top"><a href="#top">↑ Back to top</a></p>
+
+
+## [MLiNS Demos](https://apps.mlins.org/){:target="_blank" rel="noopener"} {#demos}
+
+<div class="demos-intro">
+<a href="https://apps.mlins.org/" target="_blank" rel="noopener"><img src="/assets/img/lab_logo/mlins_mark_umblue.png" alt="MLiNS Demos" width="64" height="64"></a>
+<p>Try our models in your browser - interactive demos for <strong>Prima</strong>, <strong>FastGlioma</strong>, and <strong>DeepGlioma</strong>.</p>
+</div>
 
 ## New Preprints {#selected-preprints}
 

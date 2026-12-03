@@ -33,6 +33,9 @@ We thank the organizations and families whose support makes our research possibl
 ![Todd Hollon with Dr. Antonia Novello and her family at the Joseph R. Novello, M.D. and Alfredo Quiñones-Hinojosa, M.D., Ph.D., Research Professorship ceremony](/assets/img/lab/mlins_novello_professorship_antonia_novello.jpg)
 *Celebrating the inaugural Joseph R. Novello, M.D. and Alfredo Quiñones-Hinojosa, M.D., Ph.D., Research Professorship in Neurosurgery with Dr. Antonia Novello and her family. We are deeply grateful for their generosity and their commitment to advancing care for patients with brain and spine disease.*
 
+![The MLiNS Lab team with Dr. Antonia Novello, former U.S. Surgeon General, holding the Novello professorship medal](/assets/img/lab/mlins_lab_with_antonia_novello.jpg)
+*The whole MLiNS Lab with **Dr. Antonia Novello**, former U.S. Surgeon General. Our team is inspired by her lifelong commitment to public health and grateful for her support of our research.*
+
 ![Todd Hollon with Dr. Alfredo Quiñones-Hinojosa and Chair of Neurosurgery Dr. Aditya Pandey at the Novello and Quiñones-Hinojosa Research Professorship ceremony](/assets/img/lab/mlins_novello_professorship_quinones_pandey.jpg)
 *Honored to be joined by **Dr. Alfredo Quiñones-Hinojosa**, world-renowned neurosurgeon-scientist and co-namesake of the professorship, and **Dr. Aditya Pandey**, our outstanding Chair of the Department of Neurosurgery, whose leadership and mentorship make our work possible.*
 
