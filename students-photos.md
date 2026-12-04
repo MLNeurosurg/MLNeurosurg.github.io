@@ -122,6 +122,17 @@ Outings, meals, symposiums, and other moments with the team.
 
   @media (max-width: 900px) { .photo-mosaic { column-count: 2; } }
   @media (max-width: 480px) { .photo-mosaic { column-count: 1; } }
+
+  /* With JS, photo-lightbox.js deals the photos into these columns left to
+     right, so the mosaic reads row by row in the order of lab_photos.yml. */
+  .photo-mosaic.is-arranged {
+    column-count: auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .photo-mosaic .mosaic-col { flex: 1 1 0; min-width: 0; }
+  .photo-mosaic.is-arranged figure { display: block; }
 </style>
 
 <div class="photo-mosaic">

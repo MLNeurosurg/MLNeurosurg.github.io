@@ -3,8 +3,37 @@
 // button, or a click on the backdrop; step through with the arrows, the
 // arrow keys, or a swipe. Without JS the links still open the image itself.
 (function () {
+  // Lay the mosaic out so it reads left to right, row by row, in the order of
+  // _data/lab_photos.yml: photo 1 goes in column 1, photo 2 in column 2, and
+  // so on, wrapping round. (Plain CSS columns would fill each column top to
+  // bottom instead.) Without JS the page falls back to CSS columns.
+  function arrangeMosaic(mosaic, figures) {
+    var n = window.matchMedia('(max-width: 480px)').matches ? 1
+          : window.matchMedia('(max-width: 900px)').matches ? 2 : 3;
+    if (mosaic.getAttribute('data-cols') === String(n)) return;
+    var cols = [];
+    for (var c = 0; c < n; c++) {
+      var col = document.createElement('div');
+      col.className = 'mosaic-col';
+      cols.push(col);
+    }
+    figures.forEach(function (fig, i) { cols[i % n].appendChild(fig); });
+    mosaic.textContent = '';
+    cols.forEach(function (col) { mosaic.appendChild(col); });
+    mosaic.setAttribute('data-cols', String(n));
+    mosaic.classList.add('is-arranged');
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
+    // Read the photos in data order before the mosaic moves them into columns,
+    // so the lightbox steps through them in that order too.
     var links = Array.prototype.slice.call(document.querySelectorAll('.photo-mosaic a'));
+    var mosaic = document.querySelector('.photo-mosaic');
+    if (mosaic) {
+      var figures = Array.prototype.slice.call(mosaic.querySelectorAll('figure'));
+      arrangeMosaic(mosaic, figures);
+      window.addEventListener('resize', function () { arrangeMosaic(mosaic, figures); });
+    }
     var box = document.getElementById('photo-lightbox');
     if (!links.length || !box || typeof box.showModal !== 'function') return;
 

@@ -490,6 +490,9 @@ ul.program-list {
   padding-left: 0;
 }
 
+/* Program names slightly larger than the body text; descriptions stay at base size */
+ul.program-list li strong { font-size: 1.1em; }
+
 ul.program-list li {
   position: relative;
   padding-left: 62px;

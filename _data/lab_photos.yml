@@ -1,43 +1,35 @@
 # Photos on /students/photos/ (rendered as a mosaic by students-photos.md).
 # Fields: image, alt (describes the photo for screen readers), caption (shown under it),
 # teaser (optional: true = shown in the photo banner on the Team page; about 5 works best).
-# Order here is the order on the page.
+# Order here is the order on the page: newest first. Add new photos where they fall
+# in time (usually at the top).
 
 main:
-  - image: /assets/img/lab/mlins_aaai_2025_rscd_yiwei.jpg
-    alt: "Yiwei Lyu standing beside his poster \"Step-calibrated diffusion for biomedical optical image restoration\" (RSCD) at AAAI 2025"
-    caption: "Yiwei presenting RSCD at AAAI 2025."
-  - image: /assets/img/lab/mlins_cvpr_2026_itemizedclip_yiwei.jpg
-    alt: "A crowd gathered at Yiwei Lyu's ItemizedCLIP poster, \"Learning complete and explainable visual representations from itemized text supervision\", at CVPR 2026 in Denver"
-    caption: "A steady stream of people at Yiwei's ItemizedCLIP poster at CVPR 2026."
-  - image: /assets/img/lab/mlins_neurips_2024_spt_renly.jpg
-    alt: "Renly Hou standing beside his poster \"A self-supervised framework for learning whole slide representations\" at the NeurIPS 2024 AIM-FM Workshop"
-    caption: "Renly presenting Slide Pre-trained Transformers (SPT) at NeurIPS 2024."
-  - image: /assets/img/lab/mlins_lab_with_antonia_novello.jpg
-    alt: "The MLiNS Lab team with Dr. Antonia Novello, former U.S. Surgeon General, who is holding a medal"
-    caption: "The whole lab with Dr. Antonia Novello, former U.S. Surgeon General."
-  - image: /assets/img/lab/mlins_lab_dinner_pacific_rim.jpg
-    alt: "MLiNS lab members smiling around a table at dinner at Pacific Rim"
-    caption: "Lab dinner at Pacific Rim."
-  - image: /assets/img/lab/mlins_phd_defense_renly.jpg
-    alt: "MLiNS lab members gathered in a classroom after Renly Hou's PhD thesis defense"
-    caption: "Celebrating Renly's successful PhD thesis defense. Congratulations, Dr. Hou!"
-  - image: /assets/img/lab/mlins_rsna_2026_neurovl_akshay.jpg
-    alt: "Akshay Rao at the podium presenting Neuro-VL: A frontier machine intelligence for human neuroimaging at RSNA 2026, with the Neuro-VL demo on screen"
-    caption: "Akshay presenting Neuro-VL at RSNA 2026."
   - image: /assets/img/lab/mlins_rsna_2026_plenary_prima_neurovfm.jpg
     alt: "RSNA 2026 plenary slide titled \"Several neuroimaging models have been released\", featuring BrainIAC, Prima, and NeuroVFM"
     caption: "The RSNA 2026 plenary speaker highlighting Prima and NeuroVFM. We did not pay him, we promise!"
+  - image: /assets/img/lab/mlins_rsna_2026_neurovl_akshay.jpg
+    alt: "Akshay Rao at the podium presenting Neuro-VL: A frontier machine intelligence for human neuroimaging at RSNA 2026, with the Neuro-VL demo on screen"
+    caption: "Akshay presenting Neuro-VL at RSNA 2026."
+  - image: /assets/img/lab/mlins_phd_defense_renly.jpg
+    alt: "MLiNS lab members gathered in a classroom after Renly Hou's PhD thesis defense"
+    caption: "Celebrating Renly's successful PhD thesis defense. Congratulations, Dr. Hou!"
+  - image: /assets/img/lab/mlins_lab_dinner_pacific_rim.jpg
+    alt: "MLiNS lab members smiling around a table at dinner at Pacific Rim"
+    caption: "Lab dinner at Pacific Rim."
   - image: /assets/img/lab/mlins_mstp_retreat_akshay.jpg
     teaser: true
     alt: "Akshay Rao presenting \"Engineering a clinically-grounded vision-language AI system for neuroradiology interpretation\" at the MSTP retreat"
     caption: "Akshay presenting his work on clinically-grounded vision-language AI for neuroradiology at the MSTP retreat."
-  - image: /assets/img/lab/mlins_sno_2026_neurovfm_akhil.jpg
-    alt: "Akhil Kondepudi presenting his NeuroVFM poster at the Society for Neuro-Oncology 2026 Annual Meeting"
-    caption: "Akhil presenting NeuroVFM at SNO 2026."
+  - image: /assets/img/lab/mlins_sno_2026_invited_talk_todd.jpg
+    alt: "Todd Hollon at the podium at the Society for Neuro-Oncology 31st Annual Meeting in Philadelphia, beneath a slide of MLiNS Lab work in intelligent neuroimaging and intelligent microscopy"
+    caption: "Invited talk at SNO 2026."
   - image: /assets/img/lab/mlins_sno_2026_silica_cheng.jpg
     alt: "Cheng Jiang presenting Silica at the Society for Neuro-Oncology 2026 Annual Meeting"
     caption: "Cheng presenting Silica at SNO 2026."
+  - image: /assets/img/lab/mlins_sno_2026_neurovfm_akhil.jpg
+    alt: "Akhil Kondepudi presenting his NeuroVFM poster at the Society for Neuro-Oncology 2026 Annual Meeting"
+    caption: "Akhil presenting NeuroVFM at SNO 2026."
   - image: /assets/img/lab/mlins_eano_2026_plenary_panel.jpg
     alt: "Invited plenary panel at EANO 2026 in Rome, Italy"
     caption: "Invited plenary panel at EANO 2026 in Rome, Italy."
@@ -47,82 +39,130 @@ main:
   - image: /assets/img/lab/mlins_eccv_poster_distillgaze_cheng.jpg
     alt: "Cheng Jiang presenting DistillGaze at ECCV 2026"
     caption: "Cheng presenting at ECCV."
-  - image: /assets/img/lab/mlins_cvpr_oral_codev_renly.jpg
-    alt: "Renly Hou presenting CodeV as an oral talk at CVPR 2026 in Denver, Colorado"
-    caption: "Renly giving his oral presentation on CodeV at CVPR 2026, selected in the top 1% of submissions."
-  - image: /assets/img/lab/mlins_panel_discussion_berger_orringer.png
-    alt: "Panel discussion with Mitchel Berger, MD and Daniel Orringer, MD"
-    caption: "With Douglas Kondziolka (Editor-in-Chief of Neurosurgery), discussing the role of AI in scientific publications at the Society of Neurological Surgeons 2026"
-  - image: /assets/img/lab/mlins_novello_professorship_ceremony.png
-    alt: "Joseph R. Novello, MD and Alfredo Quinones-Hinojosa, MD Research Professorship in Neurosurgery ceremony"
-    caption: "Todd being awarded his professorship by our outstanding Chair, Dr. Aditya Pandey."
-  - image: /assets/img/lab/mlins_novello_professorship_family.png
-    alt: "Family and guests at the Novello / Quinones-Hinojosa Research Professorship ceremony"
-    caption: "My wonderful family all in one photo!"
-  - image: /assets/img/lab/mlins_or_neurosurgery.png
-    alt: "Neurosurgery case in the operating room"
-    caption: "Operating with our Chief Resident, Joey Linzey."
-  - image: /assets/img/lab/mlins_match_day_ceremony.png
-    alt: "Match Day celebration - neurosurgery match at Michigan Medicine"
-    caption: "Samir being awarded the UM Khan Neurosurgery Award for best medical student."
-  - image: /assets/img/lab/mlins_cns_keynote_deepglioma.png
-    alt: "Keynote at the Congress of Neurological Surgeons meeting - DeepGlioma AI-based molecular classification of diffuse gliomas"
-    caption: "Plenary Talk at the Congress of Neurological Surgeons 2024. Big win for the MLiNS Lab."
-  - image: /assets/img/lab/mlins_aans_realtime_intraoperative_diagnostics.png
-    alt: "AANS annual meeting presentation - Real-time Intraoperative Diagnostics in Brain Tumor Surgery (Todd Hollon, MD, Machine Learning in Neurosurgery Lab, University of Michigan)"
-    caption: "Giving a talk about inraoperative diagnosis at AANS 2026."
-  - image: /assets/img/lab/mlins_silica_demo_presentation.png
-    alt: "Silica demo - cell mapping on stimulated Raman histology at University of Michigan Medical School"
-    caption: "Cheng giving an excellent talk on his latest results single cell representation learning."
-  - image: /assets/img/lab/mlins_fun_outing.png
-    alt: "MLiNS lab dinner outing"
-    caption: "Lab dinner at Everest Sherpa."
-  - image: /assets/img/lab/mlins_fun_dinner_long_table.png
-    alt: "Lab dinner, long table"
-    caption: "Lab dinner at Madras Masala."
-  - image: /assets/img/lab/mlins_symposium_fusion_xrays.png
-    alt: "Research symposium - fusion assessment using X-rays"
-    caption: "Rush presenting his breakthrough work on predicting spinal fusion from X-Rays only."
-  - image: /assets/img/lab/mlins_outdoors_group.png
-    teaser: true
-    alt: "Lab group outdoors"
-    caption: "The team!"
-  - image: /assets/img/lab/mlins_symposium_virtual_biopsies_may2025.png
-    alt: "Research symposium - virtual biopsies with neuroimaging models (May 2025)"
-    caption: "Samir moving the needle on virtual biopsies."
-  - image: /assets/img/lab/mlins_fun_dinner_round_table.png
-    alt: "Lab dinner, round table"
-    caption: "Summer lab dinner. Celebrating rotating students and interns."
-  - image: /assets/img/lab/mlins_library_of_congress_selfie.png
-    teaser: true
-    alt: "Lab group selfie at the Library of Congress"
-    caption: "Friends celebrating at the Library of Congress."
-  - image: /assets/img/lab/mlins_match_day_neurosurgery.png
-    alt: "Match Day - neurosurgery at Michigan Medicine"
-    caption: "Samir matching at UM Neurosurgery! Could not be prouder of him."
-  - image: /assets/img/lab/mlins_poster_prima_yiwei.png
-    alt: "Yiwei Lyu with PRIMA poster"
-    caption: "Yiwei winning the Best Abstract on AI for Science at UM AI symposium."
-  - image: /assets/img/lab/mlins_outdoor_picnic_group.png
-    alt: "Outdoor picnic, lab group"
-    caption: "Lab outing at Lowertown Cafe."
-  - image: /assets/img/lab/mlins_sno_certificate_cartoon.png
-    alt: "SNO meeting - certificate celebration (illustration)"
-    caption: "Akhil winning the Neurosurgery Award at Society of Neuro-Oncology 2024."
-  - image: /assets/img/lab/mlins_award_stage.png
-    alt: "Award presentation"
-    caption: "Our lab winning fundings for our brain tumor research at the UM Brain Tumor Symposium."
-  - image: /assets/img/lab/mlins_office_group_selfie.png
-    alt: "Lab office, group selfie"
-    caption: "Group selfie."
-  - image: /assets/img/lab/mlins_symposium_prima_presentation.jpg
-    alt: "Symposium presentation - PRIMA neuroimaging foundation model results"
-    caption: "Presenting in Mackinaw Island at the Michigan Association of Neurological Surgeons 2025."
-  - image: /assets/img/lab/mlins_wedding_celebration.png
-    teaser: true
-    alt: "Lab members at a wedding celebration"
-    caption: "Asadur's wedding. He invited the whole lab!"
   - image: /assets/img/lab/mlins_fun_lab_dinner_group.jpg
     teaser: true
     alt: "MLiNS lab members at a group dinner"
     caption: "Dinner out with the team."
+  - image: /assets/img/lab/mlins_cvpr_oral_codev_renly.jpg
+    alt: "Renly Hou presenting CodeV as an oral talk at CVPR 2026 in Denver, Colorado"
+    caption: "Renly giving his oral presentation on CodeV at CVPR 2026, selected in the top 1% of submissions."
+  - image: /assets/img/lab/mlins_cvpr_2026_itemizedclip_yiwei.jpg
+    alt: "A crowd gathered at Yiwei Lyu's ItemizedCLIP poster, \"Learning complete and explainable visual representations from itemized text supervision\", at CVPR 2026 in Denver"
+    caption: "A steady stream of people at Yiwei's ItemizedCLIP poster at CVPR 2026."
+  - image: /assets/img/lab/mlins_um_ai_summit_2026_derek_peterson.jpg
+    alt: "Todd Hollon and historian Derek Peterson talking at the speakers' table at the University of Michigan AI Summit, with the \"Everything That Is Wrong About AI\" banner behind them"
+    caption: "Speaking with African historian and MacArthur \"Genius Grant\" winner Derek Peterson at the 2026 UM AI Summit."
+  - image: /assets/img/lab/mlins_um_ai_summit_2026_panel.jpg
+    alt: "Panel at the University of Michigan AI Summit, \"Everything That Is Wrong About AI: A Critical Look at Challenges & Opportunities\", with a moderator at the podium and six panelists seated before an audience"
+    caption: "Speaking at the 2026 UM AI Summit, representing Michigan Medicine. Thanks to CTO Ravi Pendse!"
+  - image: /assets/img/lab/mlins_panel_discussion_berger_orringer.png
+    alt: "Panel discussion with Mitchel Berger, MD and Daniel Orringer, MD"
+    caption: "With Douglas Kondziolka (Editor-in-Chief of Neurosurgery), discussing the role of AI in scientific publications at the Society of Neurological Surgeons 2026"
+  - image: /assets/img/lab/mlins_aans_realtime_intraoperative_diagnostics.png
+    alt: "AANS annual meeting presentation - Real-time Intraoperative Diagnostics in Brain Tumor Surgery (Todd Hollon, MD, Machine Learning in Neurosurgery Lab, University of Michigan)"
+    caption: "Giving a talk about inraoperative diagnosis at AANS 2026."
+  - image: /assets/img/lab/mlins_match_day_ceremony.png
+    alt: "Match Day celebration - neurosurgery match at Michigan Medicine"
+    caption: "Samir being awarded the UM Khan Neurosurgery Award for best medical student."
+  - image: /assets/img/lab/mlins_match_day_neurosurgery.png
+    alt: "Match Day - neurosurgery at Michigan Medicine"
+    caption: "Samir matching at UM Neurosurgery! Could not be prouder of him."
+  - image: /assets/img/lab/mlins_or_neurosurgery.png
+    alt: "Neurosurgery case in the operating room"
+    caption: "Operating with our Chief Resident, Joey Linzey."
+  - image: /assets/img/lab/mlins_silica_demo_presentation.png
+    alt: "Silica demo - cell mapping on stimulated Raman histology at University of Michigan Medical School"
+    caption: "Cheng giving an excellent talk on his latest results single cell representation learning."
+  - image: /assets/img/lab/mlins_wedding_celebration.png
+    teaser: true
+    alt: "Lab members at a wedding celebration"
+    caption: "Asadur's wedding. He invited the whole lab!"
+  - image: /assets/img/lab/mlins_office_group_selfie.png
+    alt: "Lab office, group selfie"
+    caption: "Group selfie."
+  - image: /assets/img/lab/mlins_library_of_congress_selfie.png
+    teaser: true
+    alt: "Lab group selfie at the Library of Congress"
+    caption: "Friends celebrating at the Library of Congress."
+  - image: /assets/img/lab/mlins_fun_dinner_long_table.png
+    alt: "Lab dinner, long table"
+    caption: "Lab dinner at Madras Masala."
+  - image: /assets/img/lab/mlins_fun_outing.png
+    alt: "MLiNS lab dinner outing"
+    caption: "Lab dinner at Everest Sherpa."
+  - image: /assets/img/lab/mlins_symposium_prima_presentation.jpg
+    alt: "Symposium presentation - PRIMA neuroimaging foundation model results"
+    caption: "Presenting on Mackinac Island at the Michigan Association of Neurological Surgeons 2025."
+  - image: /assets/img/lab/mlins_mans_2025_mackinac_porch.jpg
+    alt: "Four neurosurgeons with Michigan Association of Neurological Surgeons speaker badges, including David Altshuler and Todd Hollon, smiling around a table on a long hotel porch with yellow awnings"
+    caption: "Michigan Association of Neurological Surgeons 2025 on Mackinac Island."
+  - image: /assets/img/lab/mlins_fun_dinner_round_table.png
+    alt: "Lab dinner, round table"
+    caption: "Summer lab dinner. Celebrating rotating students and interns."
+  - image: /assets/img/lab/mlins_outdoor_picnic_group.png
+    alt: "Outdoor picnic, lab group"
+    caption: "Lab outing at Lowertown Cafe."
+  - image: /assets/img/lab/mlins_outdoors_group.png
+    teaser: true
+    alt: "Lab group outdoors"
+    caption: "The team!"
+  - image: /assets/img/lab/mlins_award_stage.png
+    alt: "Award presentation"
+    caption: "Our lab winning fundings for our brain tumor research at the UM Brain Tumor Symposium."
+  - image: /assets/img/lab/mlins_poster_prima_yiwei.png
+    alt: "Yiwei Lyu with PRIMA poster"
+    caption: "Yiwei winning the Best Abstract on AI for Science at UM AI symposium."
+  - image: /assets/img/lab/mlins_symposium_fusion_xrays.png
+    alt: "Research symposium - fusion assessment using X-rays"
+    caption: "Rush presenting his breakthrough work on predicting spinal fusion from X-Rays only."
+  - image: /assets/img/lab/mlins_symposium_virtual_biopsies_may2025.png
+    alt: "Research symposium - virtual biopsies with neuroimaging models (May 2025)"
+    caption: "Samir moving the needle on virtual biopsies."
+  - image: /assets/img/lab/mlins_novello_professorship_lecture.jpg
+    alt: "Todd Hollon at the podium in a University of Michigan Medical School auditorium beneath a slide reading \"Todd C. Hollon, M.D., Joseph R. Novello, M.D. and Alfredo Quiñones-Hinojosa, M.D. Research Professor of Neurosurgery\""
+    caption: "A very special day in 2025."
+  - image: /assets/img/lab/mlins_novello_professorship_dr_q_family.jpg
+    alt: "Selfie of Todd Hollon with Dr. Alfredo Quiñones-Hinojosa and family in a sunlit lobby at the 2025 professorship event"
+    caption: "Dr. Q (Alfredo Quiñones-Hinojosa) and family at the professorship dinner, 2025."
+  - image: /assets/img/lab/mlins_lab_with_antonia_novello.jpg
+    alt: "The MLiNS Lab team with Dr. Antonia Novello, former U.S. Surgeon General, who is holding a medal"
+    caption: "The whole lab with Dr. Antonia Novello, former U.S. Surgeon General."
+  - image: /assets/img/lab/mlins_novello_professorship_family.png
+    alt: "Family and guests at the Novello / Quinones-Hinojosa Research Professorship ceremony"
+    caption: "My wonderful family all in one photo!"
+  - image: /assets/img/lab/mlins_novello_professorship_ceremony.png
+    alt: "Joseph R. Novello, MD and Alfredo Quinones-Hinojosa, MD Research Professorship in Neurosurgery ceremony"
+    caption: "Todd being awarded his professorship by our outstanding Chair, Dr. Aditya Pandey."
+  - image: /assets/img/lab/mlins_aaai_2025_rscd_yiwei.jpg
+    alt: "Yiwei Lyu standing beside his poster \"Step-calibrated diffusion for biomedical optical image restoration\" (RSCD) at AAAI 2025"
+    caption: "Yiwei presenting RSCD at AAAI 2025."
+  - image: /assets/img/lab/mlins_neurips_2024_spt_renly.jpg
+    alt: "Renly Hou standing beside his poster \"A self-supervised framework for learning whole slide representations\" at the NeurIPS 2024 AIM-FM Workshop"
+    caption: "Renly presenting Slide Pre-trained Transformers (SPT) at NeurIPS 2024."
+  - image: /assets/img/lab/mlins_sno_certificate_cartoon.png
+    alt: "SNO meeting - certificate celebration (illustration)"
+    caption: "Akhil winning the Neurosurgery Award at Society of Neuro-Oncology 2024."
+  - image: /assets/img/lab/mlins_cns_keynote_deepglioma.png
+    alt: "Keynote at the Congress of Neurological Surgeons meeting - DeepGlioma AI-based molecular classification of diffuse gliomas"
+    caption: "Plenary Talk at the Congress of Neurological Surgeons 2024. Big win for the MLiNS Lab."
+  - image: /assets/img/lab/mlins_dcmb_2024_survival_renly.jpg
+    alt: "Renly Hou at a lectern presenting Kaplan-Meier survival curves for IDH-mutant and IDH-wildtype gliomas from TCGA to a seated audience"
+    caption: "Renly giving a talk to DCMB in 2024. Impressive work on SRH-based survival prediction."
+  - image: /assets/img/lab/mlins_solar_eclipse_2024.jpg
+    alt: "Lab members wearing paper eclipse glasses and looking up at the sky outside a hospital building on a sunny spring day"
+    caption: "Watching the solar eclipse together, April 2024."
+  - image: /assets/img/lab/mlins_academy_neurosurgery_2023.jpg
+    alt: "Jennifer Strahle, Todd Hollon, and Khoi Than standing together with American Academy of Neurological Surgery badges at the 2023 meeting"
+    caption: "Two of my favorite people at the American Academy of Neurological Surgery 2023."
+  - image: /assets/img/lab/mlins_lab_dinner_cardamom_2023.jpg
+    alt: "Seven lab members smiling around a booth at Cardamom restaurant"
+    caption: "Lab dinner at Cardamom, 2023."
+  - image: /assets/img/lab/mlins_neurips_2022_new_orleans_group.jpg
+    alt: "Four lab members with conference badges standing outside the New Orleans convention center beneath a large Neural Information Processing Systems (NeurIPS) screen"
+    caption: "Great times with the early crew at NeurIPS 2022 in New Orleans."
+  - image: /assets/img/lab/mlins_neurips_2022_opensrh.jpg
+    alt: "Lab members talking with visitors at the poster \"OpenSRH: optimizing brain tumor surgery using intraoperative stimulated Raman histology\" in the NeurIPS 2022 Datasets and Benchmarks track"
+    caption: "Our first lab conference: presenting OpenSRH at NeurIPS 2022!"
+  - image: /assets/img/lab/mlins_srh_850_cases.png
+    alt: "Operating room team in scrubs holding a sign reading \"850 cases\" in front of a monitor showing a stimulated Raman histology image"
+    caption: "Celebrating 850 brain tumor cases imaged with stimulated Raman histology (SRH) at the University of Michigan."
