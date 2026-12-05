@@ -62,6 +62,9 @@ sections:
         demo: https://fastglioma.mlins.org/
         image: /assets/img/paper_logo/fastglioma.png
         url: https://www.nature.com/articles/s41586-024-08169-3
+        video: /assets/videos/fastglioma.mp4
+        video_poster: /assets/img/videos/fastglioma_or_poster.jpg
+        video_title: "AI spots microscopic tumor during brain surgery at the University of Michigan"
       - title: AI-based molecular classification of diffuse gliomas using rapid, label-free optical imaging
         authors: Todd Hollon, Cheng Jiang, Asadur Chowdury, Mustafa Nasir-Moin, Akhil Kondepudi, Alexander Aabedi, Arjun Adapa, Wajd Al-Holou, Jason Heth, Oren Sagher, Pedro Lowenstein, Maria Castro, Lisa Irina Wadiura, Georg Widhalm, Volker Neuschmelting, David Reinecke, Niklas von Spreckelsen, Mitchel Berger, Shawn Hervey-Jumper, John Golfinos, Matija Snuderl, Sandra Camelo-Piragua, Christian Freudiger, Honglak Lee, and Daniel Orringer
         conference: NATURE MEDICINE · 2023

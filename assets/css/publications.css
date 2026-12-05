@@ -534,3 +534,13 @@ html { scroll-behavior: smooth; }
   padding: 0.5rem 1rem;
   background-color: rgba(255, 203, 5, 0.08);
 }
+
+/* Optional portrait video inside a selected-publication card (e.g. FastGlioma) */
+.pub-video { margin-top: 10px; max-width: 260px; }
+.pub-video video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  background: #000;
+}

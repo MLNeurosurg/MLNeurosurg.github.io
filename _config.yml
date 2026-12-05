@@ -1,5 +1,7 @@
 # Basic Information 
-title: Todd Hollon
+title: Todd Hollon, MD
+# Line shown under the name in the sidebar.
+tagline: AI Researcher & Neurosurgeon
 position: Associate Professor
 departments:
   - name: Neurosurgery
@@ -15,21 +17,44 @@ email: tocho (at) umich.edu
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
 keywords: deep learning, biomedical imaging, medical AI, computer vision, healthcare, artificial intelligence, machine learning, medicine, neurosurgery, neuroscience
-description: Machine Learning in Neurosurgery (MLiNS) Lab at the University of Michigan, led by Todd Hollon, MD. Medical AI research spanning foundation models, intraoperative imaging, computational pathology, and neuroimaging.
+# Lab description, used for the MLiNS Lab in the homepage structured data.
+lab_description: Machine Learning in Neurosurgery (MLiNS) Lab at the University of Michigan, led by Todd Hollon, MD. Medical AI research spanning foundation models, intraoperative imaging, computational pathology, and neuroimaging.
+description: Todd Hollon, MD, is a University of Michigan neurosurgeon and AI researcher who directs the MLiNS Lab, developing medical foundation models and medical world models.
 
 # Homepage <title> (search results and browser tab). Other pages use "<Page> | <title>".
-seo_home_title: "Todd Hollon, MD | MLiNS Lab, University of Michigan"
+seo_home_title: "Todd Hollon, MD | Medical AI | University of Michigan"
 
 # Extra fields for the homepage Person structured data.
+person_name: Todd Hollon
+alternate_name: Todd C. Hollon
 honorific_suffix: MD
+person_description: Physician-scientist, neurosurgeon, and artificial intelligence researcher at the University of Michigan who directs the Machine Learning in Neurosurgery (MLiNS) Lab.
 knows_about:
-  - Neurosurgery
+  - Artificial intelligence
   - Medical artificial intelligence
-  - Foundation models
+  - Machine learning
+  - Deep learning
   - Computer vision
+  - Medical foundation models
+  - Medical world models
+  - Self-supervised learning
+  - Representation learning
+  - Vision-language models
+  - Generative modeling
+  - Computational pathology
   - Neuroimaging
   - Stimulated Raman histology
-  - Computational pathology
+  - Neurosurgery
+  - Brain tumors
+# Faculty profile pages, added to the Person "sameAs" links. Confirm each URL
+# opens your profile in a browser before uncommenting it.
+profile_links:
+#  - https://medresearch.umich.edu/profile/7291/todd-c-hollon
+#  - https://eecs.engin.umich.edu/people/hollon-todd/
+#  - https://micde.umich.edu/member/todd-hollon/
+# Other pages about the lab, added to the lab's "sameAs" links.
+lab_links:
+  - https://medresearch.umich.edu/departments/neurosurgery/research/machine-learning-neurosurgery-lab
 # ORCID profile URL (added to the structured-data "sameAs" links when set).
 # orcid: https://orcid.org/0000-0000-0000-0000
 

@@ -64,15 +64,25 @@
 
     {% comment %} Structured data: Person + Organization, homepage only. {% endcomment %}
     {% if page.url == "/" %}
-    {% capture same_as %}{% if site.google_scholar %}"{{ site.google_scholar }}",{% endif %}{% if site.github_link %}"{{ site.github_link }}",{% endif %}{% if site.linkedin %}"{{ site.linkedin }}",{% endif %}{% if site.twitter %}"{{ site.twitter }}",{% endif %}{% if site.pubmed %}"{{ site.pubmed }}",{% endif %}{% if site.huggingface %}"{{ site.huggingface }}",{% endif %}{% if site.orcid %}"{{ site.orcid }}",{% endif %}{% if site.uofm_health_profile %}"{{ site.uofm_health_profile }}"{% endif %}{% endcapture %}
+    {% capture same_as %}{% if site.google_scholar %}"{{ site.google_scholar }}",{% endif %}{% if site.github_link %}"{{ site.github_link }}",{% endif %}{% if site.linkedin %}"{{ site.linkedin }}",{% endif %}{% if site.twitter %}"{{ site.twitter }}",{% endif %}{% if site.pubmed %}"{{ site.pubmed }}",{% endif %}{% if site.huggingface %}"{{ site.huggingface }}",{% endif %}{% if site.orcid %}"{{ site.orcid }}",{% endif %}{% for l in site.profile_links %}"{{ l }}",{% endfor %}{% if site.uofm_health_profile %}"{{ site.uofm_health_profile }}"{% endif %}{% endcapture %}
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
         {
+          "@type": "ProfilePage",
+          "@id": "{{ '/#profilepage' | absolute_url }}",
+          "url": "{{ '/' | absolute_url }}",
+          "name": {{ seo_title | jsonify }},
+          "mainEntity": { "@id": "{{ '/#person' | absolute_url }}" },
+          "isPartOf": { "@id": "{{ '/#website' | absolute_url }}" }
+        },
+        {
           "@type": "Person",
           "@id": "{{ '/#person' | absolute_url }}",
-          "name": "{{ site.title }}",
+          "name": {{ site.person_name | default: site.title | jsonify }},
+          {% if site.alternate_name %}"alternateName": {{ site.alternate_name | jsonify }},{% endif %}
+          {% if site.person_description %}"description": {{ site.person_description | jsonify }},{% endif %}
           {% if site.honorific_suffix %}"honorificSuffix": "{{ site.honorific_suffix }}",{% endif %}
           "jobTitle": "{{ site.position }}",
           {% if site.knows_about %}"knowsAbout": {{ site.knows_about | jsonify }},{% endif %}
@@ -92,11 +102,12 @@
           "alternateName": "MLiNS Lab",
           "url": "{{ '/' | absolute_url }}",
           "logo": "{{ site.lab_logo_sidebar | absolute_url }}",
-          "description": "{{ site.description }}",
+          "description": "{{ site.lab_description | default: site.description }}",
           "parentOrganization": {
             "@type": "CollegeOrUniversity",
             "name": "{{ site.affiliation }}"
           },
+          {% if site.lab_links %}"sameAs": {{ site.lab_links | jsonify }},{% endif %}
           "founder": { "@id": "{{ '/#person' | absolute_url }}" }
         },
         {
@@ -130,6 +141,9 @@
 
         <h1><a href="{{ '/' | relative_url }}" aria-label="Home">{{ site.title }}</a></h1>
 
+        {% if site.tagline %}
+        <div class="tagline" style="font-size:1.10rem;font-weight:600;margin-bottom:2px;">{{ site.tagline | escape }}</div>
+        {% endif %}
         {% if site.position %}
         <position style="font-size:1.10rem;">{{ site.position }}</position>
         <br>
