@@ -165,6 +165,21 @@ main:
     link: "/assets/papers/5990_Towards_Scalable_Language.pdf"
   - title: Blog
     link: https://zch0414.github.io/hlip-ablation/
+- title: 'Applications of Label-Free Imaging for Tracking Particulate Matter and Environmental Exposures in Inflammatory Airway Disease: A Scoping Review'
+  bib_key: tullis2026applications
+  keywords: [label-free imaging, Raman spectroscopy, airway disease, environmental exposures]
+  authors: Tullis B, Shipman P, Smith CM, Mucha M, Alt J, Todd Hollon, Nils G. Walter, and Amarbir S. Gill
+  conference: ENVIRONMENTAL TOXICOLOGY · 2026
+  description: >
+    A PRISMA-ScR scoping review of **label-free Raman spectroscopy and fluorescence lifetime imaging microscopy (FLIM)** in human airway research. It finds that these methods can tell epithelial cells from malignant cells, show exposure-related biochemical changes, and identify particles in tissue. The review then asks whether they could track **particulate matter** through airway tissue in inflammatory airway disease.
+  venue_logo: "/assets/img/venues/environmental_toxicology.png"
+  image: "/assets/img/paper_logo/tullis2026_label_free_airway_review.png"
+  url: https://doi.org/10.1002/tox.70216
+  pills:
+  - title: DOI
+    link: https://doi.org/10.1002/tox.70216
+  - title: PubMed
+    link: https://pubmed.ncbi.nlm.nih.gov/43106188/
 - title: 'Anatomic Predilection of Isocitrate Dehydrogenase-Mutant Gliomas: A Multi-Institutional Spatial Analysis'
   bib_key: park2026anatomic
   keywords: [glioma, neuro-oncology, neurosurgery]
@@ -734,7 +749,7 @@ main:
 - title: Laminectomy at T4 and T5 for Resection of Symptomatic Cavernous Malformation
   bib_key: fredrickson2022laminectomy
   keywords: [spine, neurosurgery]
-  authors: Vance L.Fredrickson Todd C.Hollon Robert C.Rennert Marcus D.Mazur Andrew T.Dailey, and William T.Couldwell
+  authors: Vance L. Fredrickson, Todd C. Hollon, Robert C. Rennert, Marcus D. Mazur, Andrew T. Dailey, and William T. Couldwell
   conference: WORLD NEUROSURGERY · 2022
   description: >
     This operative report describes thoracic laminectomy technique for resection of a symptomatic cavernous malformation, with practical surgical considerations.

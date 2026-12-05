@@ -9,6 +9,7 @@
       {% assign seo_title = page.title | append: " | " | append: site.title %}
     {% else %}
       {% assign seo_title = site.title | append: " | " | append: site.affiliation %}
+      {% if site.seo_home_title %}{% assign seo_title = site.seo_home_title %}{% endif %}
     {% endif %}
     {% assign seo_description = page.description | default: site.description %}
     {% assign seo_url = page.url | absolute_url %}
@@ -63,7 +64,7 @@
 
     {% comment %} Structured data: Person + Organization, homepage only. {% endcomment %}
     {% if page.url == "/" %}
-    {% capture same_as %}{% if site.google_scholar %}"{{ site.google_scholar }}",{% endif %}{% if site.github_link %}"{{ site.github_link }}",{% endif %}{% if site.linkedin %}"{{ site.linkedin }}",{% endif %}{% if site.twitter %}"{{ site.twitter }}",{% endif %}{% if site.pubmed %}"{{ site.pubmed }}",{% endif %}{% if site.huggingface %}"{{ site.huggingface }}",{% endif %}{% if site.uofm_health_profile %}"{{ site.uofm_health_profile }}"{% endif %}{% endcapture %}
+    {% capture same_as %}{% if site.google_scholar %}"{{ site.google_scholar }}",{% endif %}{% if site.github_link %}"{{ site.github_link }}",{% endif %}{% if site.linkedin %}"{{ site.linkedin }}",{% endif %}{% if site.twitter %}"{{ site.twitter }}",{% endif %}{% if site.pubmed %}"{{ site.pubmed }}",{% endif %}{% if site.huggingface %}"{{ site.huggingface }}",{% endif %}{% if site.orcid %}"{{ site.orcid }}",{% endif %}{% if site.uofm_health_profile %}"{{ site.uofm_health_profile }}"{% endif %}{% endcapture %}
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -72,7 +73,9 @@
           "@type": "Person",
           "@id": "{{ '/#person' | absolute_url }}",
           "name": "{{ site.title }}",
+          {% if site.honorific_suffix %}"honorificSuffix": "{{ site.honorific_suffix }}",{% endif %}
           "jobTitle": "{{ site.position }}",
+          {% if site.knows_about %}"knowsAbout": {{ site.knows_about | jsonify }},{% endif %}
           "url": "{{ '/' | absolute_url }}",
           "image": "{{ site.avatar | absolute_url }}",
           "affiliation": {
@@ -108,6 +111,8 @@
     }
     </script>
     {% endif %}
+
+    {% if page.url == "/publications/" %}{% include publications_jsonld.html %}{% endif %}
 
   </head>
   <body>

@@ -17,6 +17,22 @@ email: tocho (at) umich.edu
 keywords: deep learning, biomedical imaging, medical AI, computer vision, healthcare, artificial intelligence, machine learning, medicine, neurosurgery, neuroscience
 description: Machine Learning in Neurosurgery (MLiNS) Lab at the University of Michigan, led by Todd Hollon, MD. Medical AI research spanning foundation models, intraoperative imaging, computational pathology, and neuroimaging.
 
+# Homepage <title> (search results and browser tab). Other pages use "<Page> | <title>".
+seo_home_title: "Todd Hollon, MD | MLiNS Lab, University of Michigan"
+
+# Extra fields for the homepage Person structured data.
+honorific_suffix: MD
+knows_about:
+  - Neurosurgery
+  - Medical artificial intelligence
+  - Foundation models
+  - Computer vision
+  - Neuroimaging
+  - Stimulated Raman histology
+  - Computational pathology
+# ORCID profile URL (added to the structured-data "sameAs" links when set).
+# orcid: https://orcid.org/0000-0000-0000-0000
+
 # Site URL, used to build absolute canonical/Open Graph/sitemap links.
 # Per-page canonicals are derived from this in _layouts/homepage.html.
 url: https://mlins.org

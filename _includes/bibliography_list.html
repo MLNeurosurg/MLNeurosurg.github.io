@@ -8,13 +8,13 @@
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     {% if link.venue_logo %}
     {% assign _logo = link.venue_logo | replace: './', '/' %}
-    <img src="{{ _logo | relative_url }}" class="venue-logo" alt="{% if link.conference_short %}{{ link.conference_short }}{% else %}Venue{% endif %}">
+    <img src="{{ _logo | relative_url }}" class="venue-logo" alt="{% assign _venue_name = link.conference | split: ' · ' | first | strip %}{% if _venue_name != '' %}{{ _venue_name | strip_html | escape }}{% elsif link.conference_short %}{{ link.conference_short | escape }}{% else %}Venue{% endif %}" loading="lazy" decoding="async">
     {% endif %}
     {% if link.image or link.conference_short %}
     <div class="teaser-with-badge">
       {% if link.image %}
       {% assign _teaser = link.image | replace: './', '/' %}
-      <img src="{{ _teaser | relative_url }}" class="teaser img-fluid z-depth-1" alt="Figure from: {{ link.title | escape }}">
+      <img src="{{ _teaser | relative_url }}" class="teaser img-fluid z-depth-1" alt="Figure from: {{ link.title | escape }}" loading="lazy" decoding="async">
       {% endif %}
       {% if link.conference_short %}
       <abbr class="badge">{{ link.conference_short }}</abbr>

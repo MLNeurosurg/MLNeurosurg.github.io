@@ -1,6 +1,11 @@
 # MLiNS news (merged from mlneurosurg.github.io/_data/news.yaml).
 # Images live in /assets/img/news/
 main:
+  - venue: AAMCNews | 2026
+    title: "AI joins the OR staff with an assignment: Increase patient safety. Todd Hollon describes real-time AI detection of brain tumor infiltration during surgery."
+    link: https://www.aamc.org/news/ai-joins-or-staff-assignment-increase-patient-safety
+    image: /assets/img/news/aamc2026_ai_joins_or_staff.jpg
+
   - venue: The Michigan Daily | 2026
     title: "U-M Board of Regents votes to proceed with $1.2 billion data center, with Todd Hollon presenting its impact on AI research"
     link: https://www.michigandaily.com/news/administration/umich-board-of-regents-votes-to-proceed-with-1-2-billion-data-center/

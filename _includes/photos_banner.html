@@ -45,7 +45,7 @@
 <a class="photos-banner" href="{{ '/students/photos/' | relative_url }}">
   <div class="photos-banner-strip">
     {%- for photo in _teasers limit: 5 %}
-    <img src="{{ photo.image | relative_url }}" alt="">
+    <img src="{{ photo.image | relative_url }}" alt="" loading="lazy" decoding="async">
     {%- endfor %}
   </div>
   <div class="photos-banner-label">

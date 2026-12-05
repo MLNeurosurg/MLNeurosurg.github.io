@@ -1,0 +1,67 @@
+{%- comment -%}
+  Structured data (schema.org ScholarlyArticle) for every paper in
+  _data/publications.yml, so search engines can tie each paper to its authors,
+  venue, year and DOI. Rendered in <head> on /publications/ only.
+  Authors are split from the display string ("A, B, and C"); entries by
+  Todd Hollon are linked back to this site.
+{%- endcomment -%}
+{%- assign _home = '/' | absolute_url -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+{%- for link in site.data.publications.main %}
+    {%- assign _year = link.conference | split: ' ' | last | strip -%}
+    {%- assign _venue = link.conference | split: ' · ' | first | strip_html | strip -%}
+    {%- assign _doi = "" -%}
+    {%- if link.url contains "doi.org/" -%}
+      {%- assign _doi = link.url | split: "doi.org/" | last -%}
+    {%- else -%}
+      {%- for pill in link.pills -%}
+        {%- if _doi == "" and pill.link contains "doi.org/" -%}
+          {%- assign _doi = pill.link | split: "doi.org/" | last -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+    {%- assign _authors = link.authors | strip_html | replace: ', and ', ', ' | replace: ' and ', ', ' | split: ', ' -%}
+    {%- assign _abstract = link.description | markdownify | strip_html | strip_newlines | strip -%}
+    {
+      "@type": "ScholarlyArticle",
+      "name": {{ link.title | strip_html | strip | jsonify }},
+      "headline": {{ link.title | strip_html | strip | truncate: 110 | jsonify }},
+      "author": [
+        {%- for a in _authors -%}
+        {%- assign _a = a | strip -%}
+        {%- if _a contains "Hollon" -%}
+        {"@type": "Person", "name": {{ _a | jsonify }}, "url": {{ _home | jsonify }}{% if site.google_scholar %}, "sameAs": {{ site.google_scholar | jsonify }}{% endif %}}
+        {%- else -%}
+        {"@type": "Person", "name": {{ _a | jsonify }}}
+        {%- endif -%}
+        {%- unless forloop.last %}, {% endunless -%}
+        {%- endfor -%}
+      ],
+      {%- if _year.size == 4 %}
+      "datePublished": {{ _year | jsonify }},
+      {%- endif %}
+      {%- if _venue != "" %}
+      "isPartOf": {"@type": "Periodical", "name": {{ _venue | jsonify }}},
+      {%- endif %}
+      {%- if link.keywords and link.keywords.size > 0 %}
+      "keywords": {{ link.keywords | join: ", " | jsonify }},
+      {%- endif %}
+      {%- if _abstract != "" %}
+      "abstract": {{ _abstract | jsonify }},
+      {%- endif %}
+      {%- if link.image %}
+      "image": {{ link.image | replace: './', '/' | absolute_url | jsonify }},
+      {%- endif %}
+      {%- if _doi != "" %}
+      "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ _doi | jsonify }}},
+      "sameAs": {{ "https://doi.org/" | append: _doi | jsonify }},
+      {%- endif %}
+      "url": {{ link.url | default: link.pdf | absolute_url | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+{%- endfor %}
+  ]
+}
+</script>
