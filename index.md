@@ -4,7 +4,7 @@ layout: homepage
 
 <!-- ## Bio {#bio} -->
 
-I am a physician-scientist, neurosurgeon, and artificial intelligence researcher at the University of Michigan, where I hold the Novello & Quiñones-Hinojosa Research Professorship in Neurosurgery. I am an Associate Professor of Neurosurgery, Computational Medicine & Bioinformatics and, Computer Science & Engineering. I direct the ***Machine Learning in Neurosurgery (MLiNS) Lab***, an interdisciplinary research laboratory dedicated to advancing artificial intelligence and its applications in human health and disease.
+I am a physician-scientist, neurosurgeon, and artificial intelligence researcher at the University of Michigan, where I hold the Novello & Quiñones-Hinojosa Research Professorship in Neurosurgery. I am an Associate Professor of Neurosurgery, Computational Medicine & Bioinformatics, and Computer Science & Engineering. I direct the ***Machine Learning in Neurosurgery (MLiNS) Lab***, an interdisciplinary research laboratory dedicated to advancing artificial intelligence and its applications in human health and disease.
 
 Our research spans computer vision, deep learning, self-supervised learning, multimodal representation learning, generative modeling, and medical foundation models. We develop new computational methods for learning from large-scale healthcare data, including medical imaging, computational pathology, and electronic health records. A major direction of our research is the development of medical world models that can understand human anatomy, predict disease progression, and support clinical reasoning and decision-making. Our broader scientific interests include the fundamental principles of visual intelligence, representation learning, and predictive learning.
 
