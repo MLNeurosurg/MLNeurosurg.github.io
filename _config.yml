@@ -56,7 +56,7 @@ profile_links:
 lab_links:
   - https://medresearch.umich.edu/departments/neurosurgery/research/machine-learning-neurosurgery-lab
 # ORCID profile URL (added to the structured-data "sameAs" links when set).
-# orcid: https://orcid.org/0000-0000-0000-0000
+orcid: https://orcid.org/0000-0001-5987-6531
 
 # Site URL, used to build absolute canonical/Open Graph/sitemap links.
 # Per-page canonicals are derived from this in _layouts/homepage.html.

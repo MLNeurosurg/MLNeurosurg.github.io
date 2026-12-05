@@ -61,8 +61,8 @@
       {% endif %}
     </div>
     {% if link.video %}
-    <div class="pub-video">
-      <video controls playsinline preload="none"{% if link.video_poster %} poster="{{ link.video_poster | relative_url }}"{% endif %} width="540" height="960" aria-label="{{ link.video_title | default: link.title | escape }}">
+    <div class="pub-video" style="max-width:220px;">
+      <video controls playsinline preload="none"{% if link.video_poster %} poster="{{ link.video_poster | relative_url }}"{% endif %} width="220" height="391" style="width:100%;height:auto;" aria-label="{{ link.video_title | default: link.title | escape }}">
         <source src="{{ link.video | relative_url }}" type="video/mp4">
       </video>
     </div>

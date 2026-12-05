@@ -536,7 +536,7 @@ html { scroll-behavior: smooth; }
 }
 
 /* Optional portrait video inside a selected-publication card (e.g. FastGlioma) */
-.pub-video { margin-top: 10px; max-width: 260px; }
+.pub-video { margin-top: 10px; max-width: 220px; }
 .pub-video video {
   width: 100%;
   height: auto;
