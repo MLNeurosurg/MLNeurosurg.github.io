@@ -1,6 +1,23 @@
 # Full publication list (recent first, then lab archive from mlneurosurg.github.io).
 # Homepage highlights: _data/selected_publications.yml + _includes/selected_publications.md
 main:
+- title: Residualization simplifies medical image generation
+  bib_key: huang2026residualization
+  keywords: [generative models, medical image generation, diffusion transformer, anatomical atlas, neuroimaging]
+  authors: Ruirui Huang, Cheng Jiang, Yiwei Lyu, Akhil Kondepudi, Chenhui Zhao, Akshay T Rao, Soumyanil Banerjee, and Todd Hollon
+  conference: arXiv · 2026
+  description: >
+    **Aardvark** (Atlas-Anchored Residual DiT) registers an anatomical atlas to each scan and learns to generate only the smoother, patient-specific residual. Across six volumetric MRI and CT datasets of the head, chest, and abdomen, it cuts mean FID by 52% and reaches about 5x higher coverage and density than a flow-matching baseline, with fewer training steps and smaller models.
+  venue_logo: "/assets/img/venues/arxiv-logo.png"
+  image: "/assets/img/paper_logo/huang2026_aardvark.png"
+  url: https://arxiv.org/abs/2612.08168
+  pills:
+  - title: arXiv
+    link: https://arxiv.org/abs/2612.08168
+  - title: PDF
+    link: https://arxiv.org/pdf/2612.08168
+  - title: Website
+    link: https://ruiruihuangannie.github.io/aardvark/
 - title: A frontier machine intelligence for human neuroimaging
   bib_key: zhao2026frontier
   keywords: [neuroimaging, vision-language model, radiology report generation, health system learning]

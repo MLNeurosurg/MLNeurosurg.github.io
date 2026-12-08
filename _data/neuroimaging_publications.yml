@@ -1,5 +1,21 @@
 # Related publications for /research/neuroimaging/ (same schema as publications.yml).
 main:
+  - title: Residualization simplifies medical image generation
+    authors: Ruirui Huang, Cheng Jiang, Yiwei Lyu, Akhil Kondepudi, Chenhui Zhao, Akshay T Rao, Soumyanil Banerjee, and Todd Hollon
+    conference: arXiv · 2026
+    description: >
+      **Aardvark** (Atlas-Anchored Residual DiT) registers an anatomical atlas to each scan and learns to generate only the smoother, patient-specific residual. Across six volumetric MRI and CT datasets of the head, chest, and abdomen, it cuts mean FID by 52% and reaches about 5x higher coverage and density than a flow-matching baseline, with fewer training steps and smaller models.
+    venue_logo: "/assets/img/venues/arxiv-logo.png"
+    url: https://arxiv.org/abs/2612.08168
+    image: "/assets/img/paper_logo/huang2026_aardvark.png"
+    pills:
+      - title: arXiv
+        link: https://arxiv.org/abs/2612.08168
+      - title: PDF
+        link: https://arxiv.org/pdf/2612.08168
+      - title: Website
+        link: https://ruiruihuangannie.github.io/aardvark/
+
   - title: A frontier machine intelligence for human neuroimaging
     authors: Chenhui Zhao, Akshay Rao, Akhil Kondepudi, Yiwei Lyu, Xinhai Hou, Rikhil Seshadri, Cheng Jiang, Soumyanil Banerjee, Rushikesh Joshi, Samir Harake, Ashok Srinivasan, Shruti Mishra, Francisco Rivas-Rodriguez, Seunghong Rhee, Nathaniel Roddenberry, Neeraj Chaudhary, Zach Wilseck, Paul Park, Honglak Lee, Vikas Gulani, Aditya Pandey, and Todd Hollon
     conference: arXiv · 2026
