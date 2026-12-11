@@ -437,6 +437,11 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
   text-align: right;
 }
 
+/* "More videos and podcasts here" link under the homepage videos */
+.more-videos {
+  font-size: 1.15em;
+}
+
 /* Keep the heading clear of the viewport edge after a jump */
 section h2[id] { scroll-margin-top: 1rem; }
 html { scroll-behavior: smooth; }

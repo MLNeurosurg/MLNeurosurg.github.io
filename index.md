@@ -84,6 +84,12 @@ Listen: [Neuro-VL podcast](https://www.youtube.com/watch?v=IonqTwTNwuI){:target=
 ## MLiNS Videos and Podcasts {#videos}
 
 <div class="hero-video">
+<a class="video-facade" href="https://www.youtube.com/watch?v=FyiyPCtRP1c&amp;t=1720s" target="_blank" rel="noopener"><img src="/assets/img/videos/michigan_ai_symposium_2026.jpg" alt="Todd Hollon's invited talk at the Michigan AI 2026 Symposium - play video on YouTube" width="1280" height="720" loading="lazy"></a>
+</div>
+
+[Michigan AI 2026 Symposium: Invited Talk by Todd Hollon](https://www.youtube.com/watch?v=FyiyPCtRP1c&t=1720s){:target="_blank" rel="noopener"} (starts at 28:40).
+
+<div class="hero-video">
 <a class="video-facade" href="https://www.youtube.com/watch?v=I7l98lXIxMI&amp;t=3688s" data-youtube-id="I7l98lXIxMI" data-start="3688" data-title="University of Michigan Regents Meeting - November 2026"><img src="/assets/img/videos/umich_regents_nov2026.jpg" alt="Todd Hollon presenting at the University of Michigan Regents Meeting - play video" width="1280" height="720" loading="lazy"></a>
 </div>
 
@@ -95,9 +101,8 @@ Listen: [Neuro-VL podcast](https://www.youtube.com/watch?v=IonqTwTNwuI){:target=
 
 [Pioneering the Future of Brain Surgery > Look to Michigan](https://looktomichigan.umich.edu/stories/fastglioma/){:target="_blank" rel="noopener"}
 
-{% include videos.html featured=true %}
-
 More videos and podcasts [here](/videos/).
+{: .more-videos}
 
 <p class="back-to-top"><a href="#top">↑ Back to top</a></p>
 

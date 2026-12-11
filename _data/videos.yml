@@ -7,6 +7,12 @@
 # Optional: `start` (seconds) appends a start time to the URL; `start_label` (e.g. "3:20")
 #           shows a "(starts at …)" note. `featured: true` also shows it on the homepage.
 videos:
+  - title: "Michigan AI 2026 Symposium: Invited Talk by Todd Hollon"
+    id: FyiyPCtRP1c
+    start: 1720
+    start_label: "28:40"
+    thumbnail: /assets/img/videos/michigan_ai_symposium_2026.jpg
+
   - title: "University of Michigan Regents Meeting - November 2026"
     id: I7l98lXIxMI
     start: 3688

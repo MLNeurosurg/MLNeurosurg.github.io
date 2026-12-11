@@ -17,7 +17,7 @@ Omit it to show every video (used on /videos/).
 {%- assign platform_label = "YouTube" -%}
 {%- endif %}
 <div class="video-item">
-<a href="{{ url }}"><img src="{{ thumb }}" alt="{{ v.title | escape }} - watch on {{ platform_label }}" width="240" height="{% if v.thumbnail and v.platform != "vimeo" %}135{% else %}180{% endif %}"></a>
+<a href="{{ url }}"><img src="{{ thumb }}" alt="{{ v.title | escape }} - watch on {{ platform_label }}" width="360" height="{% if v.thumbnail and v.platform != "vimeo" %}203{% else %}270{% endif %}"></a>
 <a href="{{ url }}">{{ v.title | escape }} ({{ platform_label }}){% if v.start_label %} (starts at {{ v.start_label }}){% endif %}</a>
 </div>
 {% endfor -%}
