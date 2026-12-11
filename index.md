@@ -31,6 +31,7 @@ The team, the team, the team.
 
 ## MLiNS News {#news}
 
+- **Dec 2026** - **NeuroVFM** has emerged as the leading neuroimaging foundation model on the [BrainFMBench leaderboard](https://www.epics-lab.ca/BrainFMBench/){:target="_blank" rel="noopener"} for brain MRI foundation models.
 - **Dec 2026** - Annie Huang's preprint, [Residualization simplifies medical image generation](https://arxiv.org/abs/2612.08168), is released on ***arXiv***. **Aardvark** generates 3D MRI and CT by learning residuals from an anatomical atlas. Visit the [project website](https://ruiruihuangannie.github.io/aardvark/).
 - **Nov 2026** - Todd Hollon invited to present to University of Michigan Board of Regents. Watch the [Video](#videos) (starts at 1:01:28) and read [The Michigan Daily](https://www.michigandaily.com/news/administration/umich-board-of-regents-votes-to-proceed-with-1-2-billion-data-center/){:target="_blank" rel="noopener"} coverage.
 - **Nov 2026** - Chenhui Zhao's and Akshay Rao's preprint, [Neuro-VL: A frontier machine intelligence for human neuroimaging](https://arxiv.org/abs/2611.15094), is released on ***arXiv***. Watch the [video](#selected-preprints) and try the [Demo](https://neurovl.mlins.org/).
@@ -42,7 +43,6 @@ The team, the team, the team.
 - **May 2026** - [FastGlioma](https://www.nature.com/articles/s41586-024-08169-3), published in ***Nature***, is featured by UM [Look to Michigan](https://looktomichigan.umich.edu/stories/fastglioma/) campaign.
 - **Apr 2026** - Xinhai Hou's paper, ***CodeV***, is accepted at ***CVPR*** as *Oral Paper (Top 1%)*.
 - **Feb 2026** - [Prima](https://www.nature.com/articles/s41551-025-01608-0) is published in ***Nature Biomedical Engineering***.
-- **Feb 2026** - Yiwei Lyu's paper, ***ItemizedCLIP***, is accepted at ***CVPR***.
 - More news [HERE](/news/).
 
 <p class="back-to-top"><a href="#top">↑ Back to top</a></p>
