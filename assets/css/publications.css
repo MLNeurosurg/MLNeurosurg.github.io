@@ -549,3 +549,22 @@ html { scroll-behavior: smooth; }
   border-radius: 6px;
   background: #000;
 }
+
+/* Video plus an optional photo beside it (video_side_image in selected_publications.yml) */
+.pub-media { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px; margin-top: 10px; }
+/* Side by side while each can be at least 160px wide; stacked on narrow screens */
+.pub-media > * { flex: 1 1 160px; min-width: 0; max-width: 220px; }
+.pub-media .pub-video { margin-top: 0; }
+.pub-side-photo { margin: 0; }
+.pub-side-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.pub-side-photo figcaption {
+  font-size: 0.78em;
+  line-height: 1.35;
+  opacity: 0.7;
+  padding-top: 5px;
+}

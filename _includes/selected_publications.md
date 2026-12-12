@@ -61,10 +61,18 @@
       {% endif %}
     </div>
     {% if link.video %}
+    <div class="pub-media">
     <div class="pub-video" style="max-width:220px;">
       <video controls playsinline preload="none"{% if link.video_poster %} poster="{{ link.video_poster | relative_url }}"{% endif %} width="220" height="391" style="width:100%;height:auto;" aria-label="{{ link.video_title | default: link.title | escape }}">
         <source src="{{ link.video | relative_url }}" type="video/mp4">
       </video>
+    </div>
+    {% if link.video_side_image %}
+    <figure class="pub-side-photo">
+      <a href="{{ link.video_side_image | relative_url }}" target="_blank" rel="noopener"><img src="{{ link.video_side_image | relative_url }}" alt="{{ link.video_side_image_alt | escape }}" width="220" height="293" loading="lazy" decoding="async"></a>
+      {% if link.video_side_caption %}<figcaption>{{ link.video_side_caption }}</figcaption>{% endif %}
+    </figure>
+    {% endif %}
     </div>
     {% endif %}
   </div>

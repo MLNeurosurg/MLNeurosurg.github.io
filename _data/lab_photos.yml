@@ -5,6 +5,9 @@
 # in time (usually at the top).
 
 main:
+  - image: /assets/img/lab/mlins_fastglioma_linknyc_manhattan.jpg
+    alt: "LinkNYC kiosk on Lexington Avenue in Manhattan at night, with the Empire State Building behind it, showing a FastGlioma tumor infiltration map and the text \"For spotting hidden brain tumor cells in seconds, Look to Michigan\""
+    caption: "FastGlioma featured in Manhattan as part of the Look to Michigan campaign. Photo courtesy of Dr. Orringer!"
   - image: /assets/img/lab/mlins_rsna_2026_plenary_prima_neurovfm.jpg
     alt: "RSNA 2026 plenary slide titled \"Several neuroimaging models have been released\", featuring BrainIAC, Prima, and NeuroVFM"
     caption: "The RSNA 2026 plenary speaker highlighting Prima and NeuroVFM. We did not pay him, we promise!"
