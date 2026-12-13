@@ -64,7 +64,7 @@
 
     {% comment %} Structured data: Person + Organization, homepage only. {% endcomment %}
     {% if page.url == "/" %}
-    {% capture same_as %}{% if site.google_scholar %}"{{ site.google_scholar }}",{% endif %}{% if site.github_link %}"{{ site.github_link }}",{% endif %}{% if site.linkedin %}"{{ site.linkedin }}",{% endif %}{% if site.twitter %}"{{ site.twitter }}",{% endif %}{% if site.pubmed %}"{{ site.pubmed }}",{% endif %}{% if site.huggingface %}"{{ site.huggingface }}",{% endif %}{% if site.orcid %}"{{ site.orcid }}",{% endif %}{% for l in site.profile_links %}"{{ l }}",{% endfor %}{% if site.uofm_health_profile %}"{{ site.uofm_health_profile }}"{% endif %}{% endcapture %}
+    {% capture same_as %}{% if site.google_scholar %}"{{ site.google_scholar }}",{% endif %}{% if site.github_link %}"{{ site.github_link }}",{% endif %}{% if site.linkedin %}"{{ site.linkedin }}",{% endif %}{% if site.twitter %}"{{ site.twitter }}",{% endif %}{% if site.pubmed %}"{{ site.pubmed }}",{% endif %}{% if site.huggingface %}"{{ site.huggingface }}",{% endif %}{% if site.alphaxiv %}"{{ site.alphaxiv }}",{% endif %}{% if site.orcid %}"{{ site.orcid }}",{% endif %}{% for l in site.profile_links %}"{{ l }}",{% endfor %}{% if site.uofm_health_profile %}"{{ site.uofm_health_profile }}"{% endif %}{% endcapture %}
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -205,6 +205,12 @@
         {% if site.pubmed %}
         <a class="social-icon-img social-icon-pubmed" style="margin: 0 5px 0 0" href="{{ site.pubmed }}" rel="noopener" target="_blank" aria-label="Todd Hollon publications on PubMed">
           <img src="{{ '/assets/img/social/US-NLM-PubMed-Logo.svg.png' | relative_url }}" alt="PubMed" width="72" height="28" />
+        </a>
+        {% endif %}
+
+        {% if site.alphaxiv %}
+        <a class="social-icon-img" style="margin: 0 5px 0 0" href="{{ site.alphaxiv }}" rel="noopener" target="_blank" aria-label="Todd Hollon on alphaXiv">
+          <img src="{{ '/assets/img/social/alphaxiv.svg' | relative_url }}" alt="" width="18" height="18" />
         </a>
         {% endif %}
 

@@ -36,6 +36,8 @@ html[data-theme="dark"] a:hover { color: var(--global-hover-color); }
 
 html[data-theme="dark"] .social-icons a { color: #3eb7f0 !important; }
 html[data-theme="dark"] .social-icons a:hover { background-color: #2c2d3a; }
+/* alphaXiv dark red is too dim on the dark background */
+html[data-theme="dark"] .social-icons img[src$="alphaxiv.svg"] { filter: brightness(1.8); }
 
 /* Logos drawn in UM blue: flatten to black, then invert to white */
 html[data-theme="dark"] .demos-intro img,
